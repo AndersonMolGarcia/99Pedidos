@@ -1,0 +1,57 @@
+.autocomplete {
+    width: 100%;
+    position: relative;
+    display: inline-block;
+    
+}
+
+.input {
+    outline: none;
+}
+
+.autocomplete-itens{
+    position: absolute;    
+    border: 1px solid #d4d4d4;
+    border-top: none;
+    z-index: 99; /*ficar por cima dos outros campos*/
+
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+    max-height: 250px;
+}
+
+.autocomplete-itens > .autocomplete-item{
+    padding: 10px;
+    cursor: pointer;
+    background-color: #ffffff;
+    border: 1px solid #d4d4d4;
+}
+
+.autocomplete-itens div:hover {
+    background-color: #f0eeee;
+}
+
+.autocomplete-clear {
+    position: absolute;    
+    top: 1px;
+    border-radius: 3px;
+    right: 5px;
+    z-index: 2;
+    border: none;
+    height: 94%;
+    cursor: pointer;
+    background-color: #ffffff;
+
+}
+
+
+.autocomplete-img {
+    height: 28px;
+}
+
+
+

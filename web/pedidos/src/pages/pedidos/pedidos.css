@@ -1,0 +1,6 @@
+.form-pedido select {
+    border: 0px;    
+    background-color: #ffffff;
+    height: 35px;
+    cursor: pointer;
+}
